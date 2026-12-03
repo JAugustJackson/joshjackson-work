@@ -2,7 +2,7 @@
 title: "Redacted: Disclosure Unlikely"
 navTitle: Redacted
 subtitle: A complete physical product, storefront, and content channel shipped for $1,470 against a ~$180,000 replacement cost.
-order: 4
+order: 2
 featured: true
 draft: false
 card:

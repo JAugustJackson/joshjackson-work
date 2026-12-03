@@ -2,7 +2,7 @@
 title: Inner.U Migration
 navTitle: Inner.U
 subtitle: A cognitive-bias evaluation that became the design language for a shipped funnel.
-order: 3
+order: 7
 featured: true
 draft: false
 card:

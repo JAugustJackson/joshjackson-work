@@ -1,32 +1,32 @@
 ---
 title: About
-subtitle: Creative Technologist · Product Design Director · UX Strategy
+subtitle: Design Leader · Design Technologist · UX Strategy
 clients:
   - Disney
   - Universal Music Group
   - Mercer
   - Spartan Race
 highlights:
-  - label: Craft depth
-    body: >-
-      Advanced Figma, including custom plugin development, and production work
-      in Framer, Webflow, Rive, HTML/CSS, and JavaScript/React. Leadership
-      roles stayed hands-on.
   - label: Design leadership
     body: >-
-      Built and ran design teams, from a 4x expansion of Spartan's in-house
-      department to skills-based staffing at Halo. Mentorship, change
-      management, executive partnership, and a $1-2M technology budget.
-  - label: AI-native workflow
+      Built and ran design and technology teams: a 4x expansion of Spartan's in-
+      house department, critique and skills-based staffing at Halo, a $1-2M
+      technology budget, and direct partnership with a CFO and CEO.
+  - label: Hands-on craft
     body: >-
-      Early adopter of generative AI and agentic tooling: Figma + Claude, Claude
-      Code, Cursor, Subframe, v0, MCP integrations. Uses them to ship, and to
-      change how a team ships.
-  - label: Enterprise scale
+      Pixels first, then production. Designs in Sketch (with MCP) and Figma,
+      then ships in code with Claude Code, Cursor, and Git, with engineering in
+      the loop. Leadership roles stayed hands-on.
+  - label: Complexity, simplified
     body: >-
-      Led design direction and shipped design systems, component libraries, and
-      cross-platform UX for Disney, Universal Music Group, healthcare, and live
-      events.
+      Information architecture for dense systems: permission-tiered workforce
+      planning, risk-ranked multi-agent research, and severity triage across
+      nearly 90 automated QA checks.
+  - label: Internal tools & AI
+    body: >-
+      Designed and built the tooling delivery teams ran on: AI-assisted QA with
+      human review, JSON-configured intake routed to Jira, and design-system
+      governance plugins.
 jobs:
   - company: Halo Media
     location: 'NYC, Remote'
@@ -34,25 +34,46 @@ jobs:
     dates: 2023-2026
     bullets:
       - >-
-        Led product design direction across enterprise and consumer products
-        for Disney, Universal Music Group, and healthcare and SaaS clients.
+          Led product design direction across enterprise and consumer products for
+          Disney, Universal Music Group, Mercer, and healthcare and SaaS clients,
+          partnering with product and engineering leadership on strategy and
+          roadmap.
       - >-
-        Designed the server-driven UI (SDUI)/Flutter architecture for a Disney
-        mobile app, establishing Figma as the source of truth and building
-        custom plugins to verify components and tokens and streamline developer
-        handoff.
+          Owned the design system and tooling inside a multi-year server-driven UI
+          program for Disney. Established Figma as the single source of truth and
+          designed a three-plugin suite for token and component verification,
+          downstream publishing, and pre-publication review. At departure, the
+          plugins were in use and still being extended by engineering.
       - >-
-        Designed and prototyped a low-code compositional UI toolset so upstream
-        teams could test layouts and content without engineering.
+          Redesigned the UX of Silk River's multi-agent financial-risk research
+          platform on a compressed proposal timeline, organizing agent-generated
+          findings around risk as the primary hierarchy, and demoed an agentic UI
+          generated from a single written spec. The design won the engagement.
       - >-
-        Led the build of Halo's agency site in Framer, from production through
-        launch, and mentored another designer on the workflow (live at
-        halopowered.com).
+          Designed the UI for an internal AI-assisted QA platform and prototyped it
+          in code with Claude Code: a human-in-the-loop review layer over a custom
+          Playwright engine running nearly 90 automated checks, with severity
+          triage, issue drill-downs, and its own design-system library.
       - >-
-        Shipped internal tools with Claude and Cursor, including a company-wide
-        email signature generator and a configurable Jira-integrated intake
-        system, and piloted an AI-native stack (Figma + Claude, Subframe,
-        Stitch, v0, Claude Code) from design systems through MVP.
+          Led discovery and design for an AI assistant for an enterprise client's
+          account leads, consolidating client signals, meeting prep, action
+          tracking, and renewal-risk alerts into one daily workflow, with answers
+          delivered as complete reports rather than chat replies.
+      - >-
+          Designed the information architecture for a project-lifecycle intelligence
+          platform that turned junior analysts' documentation work into an approval
+          workflow. It won internal investment and became a funded internal product.
+      - >-
+          Built internal tools solo with Claude Code and Cursor, including a JSON-
+          configured intake system with decision-tree logic, Jira ticket generation,
+          and email routing, and an open-sourced company-wide signature generator.
+      - >-
+          Designed and prototyped a low-code compositional UI toolset so upstream
+          teams could test layouts and content without engineering.
+      - >-
+          Led the build of Halo's agency site in Framer, from production through
+          launch, and mentored another designer on the workflow (live at
+          halopowered.com).
   - company: Halo Media
     location: Massachusetts
     role: Design Director
@@ -88,6 +109,15 @@ jobs:
     dates: 2018-2020
     bullets:
       - >-
+          Contract designer for Halo Media on its first engagement with Mercer, and
+          the largest UX project of the career: information architecture, UX, and UI
+          for two linked workforce-planning products. A tablet tool for building
+          teams, with org charts, pricing comparisons, and views for four tiers of
+          management, used a points budget so staff could model structures without
+          seeing real financials. It led directly to its parent platform for HR
+          planning, recruiting, and budgeting, from a single hire to mass hiring.
+          The work kept the agency in contention for both builds.
+      - >-
         Independent practice between staff roles. Led a full information
         architecture overhaul, rebrand, and WordPress rebuild for CMEEC, a
         Connecticut energy company, including page-builder training, data
@@ -98,9 +128,6 @@ jobs:
       - >-
         Design and UX lead for Digios, an early digital art NFT marketplace:
         branding, UI experimentation, prototyping, and user testing.
-      - >-
-        Continued UX work for Halo across UMG artist sites, ticketing
-        platforms, and Shopify builds.
   - company: Spartan Race
     location: 'Boston, MA'
     role: VP of Digital Experience
@@ -229,23 +256,26 @@ skills:
       accessibility (WCAG), responsive design.
   - label: Leadership
     body: >-
-      Team building, skills-based staffing, design mentorship, hiring, change
-      management, stakeholder and executive communication, budget ownership,
+      Team building, skills-based staffing, design mentorship, hiring, design
+      critique, player-coach leadership, change management, stakeholder and executive communication, budget ownership,
       design-phase project leadership.
   - label: Generative AI & agentic development
     body: >-
-      Figma + Claude, Claude Code, Cursor, Subframe, Pencil.dev, Stitch, AI
-      Studio, v0, MCP integrations.
+      Claude Code, Cursor, Kiro, Figma + Claude, Subframe, Pencil.dev, Stitch,
+      AI Studio, v0, MCP integrations, custom agent skills.
   - label: Design tools
     body: >-
-      Figma (advanced, including plugin development), Adobe Creative Cloud,
-      Sketch, InVision, Zeplin.
+      Sketch (including MCP), Figma (advanced, including plugin development),
+      Adobe Creative Cloud, InVision, Zeplin.
   - label: Front-end & low-code
     body: >-
-      Framer, Webflow, Rive, HTML/CSS, JavaScript, React, JAMstack, Contentful,
-      Shopify, WordPress.
+      Framer, Webflow, Rive, HTML/CSS, JavaScript/TypeScript, React, Swift
+      (agent-assisted), Git, VS Code, Supabase, JAMstack, Contentful, Shopify,
+      WordPress.
   - label: Collaboration
     body: 'Jira, ClickUp, Notion, Linear, Slack, G Suite.'
 ---
 
-Product designer and design leader with three decades of experience, equally at home shipping the work and leading the people who ship it. Deep in UX, product design, and design systems, with hands-on fluency in Figma (including plugin development), Framer, front-end code, and AI-assisted workflows in Claude and Cursor. The career runs through staff roles and independent contracts across entertainment, healthcare, enterprise SaaS, and live events, including Disney and Universal Music Group. Still builds on his own, most recently a personal SaaS app (SMC.art) and a Framer Marketplace plugin (Gligh).
+Product designer, design technologist, and design leader with three decades in the work, equally at home leading a team, shipping as a senior individual contributor, or working as a player-coach in between. Six years at Halo Media, rising from senior designer to Director of Product Design, held some of the densest work of the career: enterprise workforce-planning software for Mercer, an AI-assisted QA platform with a human review layer, a risk-first interface for Silk River's multi-agent research product, and the design-system tooling inside a multi-year Disney mobile program. Before that came five years at Spartan Race through its international expansion, growing the creative team 4x and running a $1-2M technology budget as VP of Technology.
+
+The method is pixels first, then production: design on the canvas in Sketch and Figma, then carry the work into code with Claude Code and Cursor, with engineering in the loop the whole way. Still ships independently, most recently a SaaS app (SMC.art), a Framer Marketplace plugin (Gligh), and a native macOS utility (ScreenOCR).

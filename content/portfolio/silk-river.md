@@ -2,7 +2,7 @@
 title: Silk River
 navTitle: Silk River
 subtitle: A new information architecture and agentic UI for a high-pressure agency proposal.
-order: 2
+order: 4
 featured: true
 draft: false
 card:

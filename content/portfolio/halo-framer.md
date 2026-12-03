@@ -2,7 +2,7 @@
 title: Halo on Framer
 navTitle: Halo on Framer
 subtitle: Improving the Halo web presence by reducing internal friction.
-order: 1
+order: 3
 featured: true
 draft: false
 card:
