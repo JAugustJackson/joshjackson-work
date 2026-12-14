@@ -124,7 +124,7 @@ export function NavRail({
                   active ? "text-accent" : "text-ink hover:text-accent"
                 }`}
               >
-                <span className="flex w-[45px] shrink-0 justify-end">
+                <span className="flex w-[45px] shrink-0 justify-center rail-open:justify-end">
                   <FaIcon icon={`${weight(active)}/${glyphs[item.icon]}`} size={30} />
                 </span>
                 <span className="max-lg:sr-only overflow-hidden whitespace-nowrap text-sm font-medium uppercase tracking-[0.14em] opacity-0 transition-opacity duration-[280ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rail-open:opacity-100">
@@ -146,7 +146,7 @@ export function NavRail({
                             current ? "text-accent" : "text-ink hover:text-accent"
                           }`}
                         >
-                          <span className="flex w-[45px] shrink-0 justify-end">
+                          <span className="flex w-[45px] shrink-0 justify-center rail-open:justify-end">
                             <FaIcon icon={`${weight(current)}/file-lines`} size={13} />
                           </span>
                           <span className="truncate">{entry.navTitle}</span>
