@@ -21,6 +21,7 @@ const jost = Jost({
 
 export function generateMetadata(): Metadata {
   const site = getSite();
+  const shareImageAlt = `${site.displayName}, Creative Technologist`;
   return {
     title: {
       default: `${site.displayName} - ${site.title}`,
@@ -28,6 +29,38 @@ export function generateMetadata(): Metadata {
     },
     description: site.description,
     metadataBase: new URL(site.url),
+    openGraph: {
+      type: "website",
+      siteName: site.displayName,
+      images: [
+        {
+          url: "/images/social/opengraph.jpg",
+          width: 1200,
+          height: 630,
+          alt: shareImageAlt,
+          type: "image/jpeg",
+        },
+        {
+          url: "/images/social/x-square.jpg",
+          width: 600,
+          height: 600,
+          alt: shareImageAlt,
+          type: "image/jpeg",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      images: [
+        {
+          url: "/images/social/x-wide.jpg",
+          width: 1200,
+          height: 600,
+          alt: shareImageAlt,
+          type: "image/jpeg",
+        },
+      ],
+    },
   };
 }
 
