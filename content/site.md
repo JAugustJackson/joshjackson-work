@@ -3,7 +3,7 @@ name: Joshua Jackson
 displayName: Josh Jackson
 title: Senior Product Designer · Design Technologist · UX Strategy
 description: Design technologist bridging design, product, engineering, and AI to move from idea to shipped product.
-url: https://joshjackson.work
+url: https://www.joshjackson.work
 email: joshua.a.m.jackson@gmail.com
 contact:
   - label: Location
