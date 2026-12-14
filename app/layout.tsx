@@ -32,6 +32,7 @@ export function generateMetadata(): Metadata {
     openGraph: {
       type: "website",
       siteName: site.displayName,
+      url: "./",
       images: [
         {
           url: "/images/social/opengraph.jpg",
